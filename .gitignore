@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# PyInstaller build folders
+build/
+dist/
+*.spec
+
+# Trello exports and results (prevent accidental commit of personal data)
+*.json
+*_轉換結果.html
+*.pdf
