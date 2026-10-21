@@ -1,0 +1,35 @@
+{
+  "name": "測試看板 <script>",
+  "labels": [
+    {"id": "lb1", "name": "重要", "color": "red"},
+    {"id": "lb2", "name": "", "color": "green"},
+    {"id": "lb3", "name": "閱讀", "color": "blue_dark"}
+  ],
+  "lists": [
+    {"id": "L2", "name": "第二個列表", "pos": 2000, "closed": false},
+    {"id": "L1", "name": "第一個 & 列表", "pos": 1000, "closed": false},
+    {"id": "L3", "name": "已封存列表", "pos": 3000, "closed": true}
+  ],
+  "cards": [
+    {"id": "C1", "name": "<b>A & B</b>", "desc": "", "idList": "L1", "pos": 200, "closed": false,
+     "idLabels": ["lb1", "lb2"], "badges": {"comments": 3}},
+    {"id": "C2", "name": "排在前面的卡", "desc": "**粗體** 簡介", "idList": "L1", "pos": 100, "closed": false,
+     "idLabels": ["lb3"], "badges": {"comments": 1}},
+    {"id": "C3", "name": "已封存卡片", "desc": "x", "idList": "L1", "pos": 300, "closed": true,
+     "idLabels": [], "badges": {"comments": 0}},
+    {"id": "C4", "name": "封存列表裡的卡", "desc": "y", "idList": "L3", "pos": 100, "closed": false,
+     "idLabels": [], "badges": {"comments": 1}},
+    {"id": "C5", "name": "沒有留言的卡", "idList": "L2", "pos": 100, "closed": false,
+     "idLabels": [], "badges": {"comments": 0}}
+  ],
+  "actions": [
+    {"type": "commentCard", "date": "2026-03-02T08:43:00.123Z",
+     "data": {"card": {"id": "C1"}, "text": "第二則（較新）"}},
+    {"type": "copyCommentCard", "date": "2026-01-05T23:30:00Z",
+     "data": {"card": {"id": "C2"}, "text": "沒有毫秒的時間戳"}},
+    {"type": "commentCard", "date": "2026-02-01T00:00:00.000Z",
+     "data": {"card": {"id": "C4"}, "text": "封存列表裡的留言"}},
+    {"type": "deleteCard", "date": "2026-02-01T00:00:00.000Z",
+     "data": {"card": {"id": "C9"}}}
+  ]
+}

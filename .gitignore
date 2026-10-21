@@ -15,3 +15,6 @@ dist/
 *.json
 *_轉換結果.html
 *.pdf
+
+# Synthetic test fixtures are safe to commit
+!tests/fixtures/*.json
